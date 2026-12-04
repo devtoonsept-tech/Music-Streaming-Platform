@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+
+__pycache__/
+*.py[cod]
+/Backend/venv/
+/Backend/.venv/
+
+/Backend/0
+/Backend/1
+/Backend/services/music_service.py.before_listened.bak
